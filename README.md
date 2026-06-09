@@ -82,6 +82,7 @@ Cada projeto segue a mesma estrutura de notebook:
 
 **Jheysson Douglas**
 - GitHub: [@jheyssondouglas](https://github.com/jheyssondouglas)
+- Linkedin: [jheyssondouglas](https://www.linkedin.com/in/jheyssondouglas/)
 - Email: jheyssonx@gmail.com
 
 ---
