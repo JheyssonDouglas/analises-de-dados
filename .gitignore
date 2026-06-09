@@ -30,6 +30,13 @@ voos anac/2024/
 voos anac/2025/
 voos anac/2026/
 
-# ENEM microdados (arquivos muito grandes)
-enem/microdados_enem_2024/MICRODADOS/
+# PRF — arquivo bruto (210 MB, não versionado)
+acidentes nas rodovias federais (prf)/datatran20142024.csv
+
+# ENEM — arquivos brutos grandes (441 MB e 1.6 GB, não versionados)
+enem/microdados_enem_2024/DADOS/PARTICIPANTES_2024.csv
+enem/microdados_enem_2024/DADOS/RESULTADOS_2024.csv
+enem/microdados_enem_2024/INPUTS/
 enem/microdados_enem_2024/PROVAS E GABARITOS/
+enem/microdados_enem_2024/LEIA-ME E DOCUMENTOS TÉCNICOS/
+enem/microdados_enem_2024/DICIONÁRIO/

@@ -9,8 +9,8 @@
 | Projeto | Fonte | Período | Status |
 |---------|-------|---------|--------|
 | [✈️ Voos ANAC](./voos%20anac/) | ANAC — VRA | 2022–2026 | ✅ Concluído |
-| [🚗 Acidentes PRF](./acidentes%20nas%20rodovias%20federais%20%28prf%29/) | PRF | 2014–2024 | 🔜 Em breve |
-| [📝 ENEM 2024](./enem/) | INEP | 2024 | 🔜 Em breve |
+| [🚗 Acidentes PRF](./acidentes%20nas%20rodovias%20federais%20%28prf%29/) | PRF | 2014–2024 | ✅ Concluído |
+| [📝 ENEM 2024](./enem/) | INEP | 2024 | ✅ Concluído |
 
 ---
 
@@ -18,13 +18,36 @@
 
 **Objetivo:** avaliar o desempenho operacional das companhias aéreas que atuam no Brasil em termos de pontualidade, cancelamentos e participação de mercado.
 
-**Destaques da análise:**
-- 81 companhias aéreas analisadas ao longo de 52 meses
-- Testes estatísticos não paramétricos (Kruskal-Wallis, Spearman)
-- Score composto de performance com ponderação por KPI
-- 14 visualizações: heatmaps, radar chart, séries temporais, dispersão
+**Destaques:**
+- 81 companhias aéreas · 52 meses · testes Kruskal-Wallis e Spearman
+- Score composto de performance · 14 visualizações
 
 → **[Ver análise completa](./voos%20anac/)**
+
+---
+
+## 🚗 Acidentes PRF (2014–2024)
+
+**Objetivo:** identificar padrões de acidentes em rodovias federais, as causas mais frequentes e letais, e ranquear estados por periculosidade.
+
+**Destaques:**
+- ~947 mil acidentes · 10 anos · 27 estados
+- Análise de causas, tipos, horários e condições externas
+- Ranking de periculosidade por estado com score composto · 10 visualizações
+
+→ **[Ver análise completa](./acidentes%20nas%20rodovias%20federais%20%28prf%29/)**
+
+---
+
+## 📝 ENEM 2024
+
+**Objetivo:** explorar desigualdades educacionais no Brasil a partir dos microdados do ENEM 2024, com foco em escola pública vs. privada, desigualdade regional e perfil socioeconômico dos participantes.
+
+**Destaques:**
+- 3,48 milhões de participantes · processamento de 2 GB via chunking
+- Pipeline bronze → gold layer · 9 visualizações · radar das competências
+
+→ **[Ver análise completa](./enem/)**
 
 ---
 
