@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Claude Code (configurações locais do editor, não fazem parte do projeto)
+.claude/
+
+# Scripts de build (utilitários internos, não fazem parte do portfólio)
+**/build_notebook.py
+
+# Dados brutos (mantidos localmente, não versionados por tamanho)
+voos anac/2022/
+voos anac/2023/
+voos anac/2024/
+voos anac/2025/
+voos anac/2026/
+
+# ENEM microdados (arquivos muito grandes)
+enem/microdados_enem_2024/MICRODADOS/
+enem/microdados_enem_2024/PROVAS E GABARITOS/
